@@ -221,7 +221,7 @@ export default function PDV() {
         </style>
       </head>
       <body>
-        <div class="center bold" style="font-size:14px;">Mercado Nascimento</div>
+        <div class="center bold" style="font-size:14px;">PDV Simples</div>
         <div class="center" style="font-size:10px;">Cupom Não Fiscal</div>
         <div class="linha-dupla"></div>
         
@@ -279,7 +279,7 @@ export default function PDV() {
       `• ${item.nome}\n  ${item.tipo === 'peso' ? `${formatarPeso(item.pesoKg)} kg x R$ ${formatarMoeda(item.precoUnitario)}/kg` : `${item.quantidade} x R$ ${formatarMoeda(item.precoUnitario)}`} = R$ ${formatarMoeda((item.tipo === 'peso' ? item.pesoKg : item.quantidade) * item.precoUnitario)}`
     ).join('\n');
     const texto =
-  `🛒 *Mercado Nascimento*
+  `🛒 *PDV Simples*
   *PEDIDO* #${pedido.numero}
 📅 ${data}
 👤 Cliente: ${pedido.clienteNome}

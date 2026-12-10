@@ -229,7 +229,7 @@ export default function ContasReceber() {
       </head>
       <body>
         <div class="center bold" style="font-size:16px;">COMPROVANTE DE QUITAÇÃO</div>
-        <div class="center">Mercado Nascimento</div>
+        <div class="center">PDV Simples</div>
         <div class="linha"></div>
         <div><span class="bold">Pedido:</span> #${pedido.numero}</div>
         <div><span class="bold">Cliente:</span> ${pedido.clienteNome}</div>
@@ -287,7 +287,7 @@ export default function ContasReceber() {
         </style>
       </head>
       <body>
-        <div class="center bold" style="font-size:14px;">Mercado Nascimento</div>
+        <div class="center bold" style="font-size:14px;">PDV Simples</div>
         <div class="center" style="font-size:10px; color:#c2410c; font-weight:bold;">
           ${pedido.status === 'pendente' ? 'PEDIDO PENDENTE' : 'PAGAMENTO PARCIAL'}
         </div>
@@ -352,7 +352,7 @@ export default function ContasReceber() {
         : '⏳ *PENDENTE*';
 
     const texto =
-  `${pedido.status === 'pago' ? '✅' : pedido.status === 'parcial' ? '💰' : '⏳'} *Mercado Nascimento*
+  `${pedido.status === 'pago' ? '✅' : pedido.status === 'parcial' ? '💰' : '⏳'} *PDV Simples*
   *PEDIDO #${pedido.numero}*
 ${statusTexto}
 📅 ${data}

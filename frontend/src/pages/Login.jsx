@@ -63,7 +63,7 @@ export default function Login() {
           display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 34
         }}>🛒</div>
 
-        <h1 style={{ fontSize: 24, fontWeight: 700, margin: '0 0 4px', color: 'var(--text-primary)' }}>PDV Mercado</h1>
+        <h1 style={{ fontSize: 24, fontWeight: 700, margin: '0 0 4px', color: 'var(--text-primary)' }}>PDV Simples</h1>
         <p style={{ color: 'var(--text-secondary)', fontSize: 14, margin: '0 0 20px' }}>
           Entre para acessar o sistema
         </p>

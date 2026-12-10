@@ -185,7 +185,7 @@ export default function Dashboard() {
     <div style={{ display: 'grid', gap: 18 }}>
       <header style={{ display: 'grid', gap: 8 }}>
         <h1 style={{ margin: 0, fontSize: 24, fontWeight: 800, color: 'var(--text-primary)' }}>📊 Dashboard Simplificado</h1>
-        <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: 13 }}>PDV Mercado Nascimento</p>
+        <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: 13 }}>PDV Simples</p>
       </header>
 
       <section className="panel-card" style={{ padding: 16, background: 'linear-gradient(180deg, rgba(39,174,96,0.05), rgba(243,156,18,0.03))' }}>
