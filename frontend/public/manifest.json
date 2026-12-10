@@ -1,12 +1,12 @@
 {
-  "name": "Mercado Nascimento",
-  "short_name": "Nascimento",
+  "name": "PDV Simples",
+  "short_name": "PDV",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#f8f9fa",
   "theme_color": "#27ae60",
-  "description": "PDV Mercado Nascimento",
+  "description": "PDV Simples",
   "icons": [
     {
       "src": "/icon-192.svg",

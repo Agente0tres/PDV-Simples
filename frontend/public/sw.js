@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mercado-nascimento-v3';
+const CACHE_NAME = 'pdv-simples-v1';
 const APP_SHELL = ['/', '/index.html', '/manifest.json', '/icon-192.svg', '/icon-512.svg'];
 
 self.addEventListener('install', event => {
