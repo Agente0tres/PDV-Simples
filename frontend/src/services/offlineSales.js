@@ -1,6 +1,6 @@
 import api from './api.jsx';
 
-const STORAGE_KEY = 'mercado-nascimento-vendas-pendentes';
+const STORAGE_KEY = 'pdv-simples-vendas-pendentes';
 
 const lerFila = () => {
   try {
