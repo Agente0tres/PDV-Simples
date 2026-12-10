@@ -13,7 +13,7 @@ export default function Layout() {
   const sair = () => {
     logout();
     localStorage.clear();
-    window.location.href = 'https://pdv-mern-1.onrender.com/';
+    window.location.href = '/login';
   };
 
   // ✅ Verificações de rota — UMA POR UMA, sem função
