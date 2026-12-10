@@ -128,8 +128,8 @@ export default function Layout() {
             display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 22
           }}>🛒</div>
           <div>
-            <div style={{ fontWeight: 700, fontSize: 16, color: 'var(--text-primary)' }}>Mercado Nascimento</div>
-            <div style={{ fontSize: 11, color: 'var(--text-secondary)' }}>Qualidade e confiança na sua porta</div>
+            <div style={{ fontWeight: 700, fontSize: 16, color: 'var(--text-primary)' }}>PDV Simples</div>
+            <div style={{ fontSize: 11, color: 'var(--text-secondary)' }}>Vendas simples e rápidas</div>
           </div>
         </div>
 

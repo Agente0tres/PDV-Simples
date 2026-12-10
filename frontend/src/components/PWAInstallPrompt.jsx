@@ -102,7 +102,7 @@ export default function PWAInstallPrompt() {
           <div>
             <h3 style={{ margin: 0, fontSize: 22, fontWeight: 800 }}>Instalar o app</h3>
             <p style={{ margin: '8px 0 0', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
-              Acesse o Mercado Nascimento com mais rapidez e sem depender do navegador.
+              Acesse o PDV Simples com mais rapidez e sem depender do navegador.
             </p>
           </div>
 
