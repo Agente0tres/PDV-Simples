@@ -1,0 +1,30 @@
+# Blueprint Render — PDV Simples (back Node + front estático)
+# Deploy: no dashboard do Render > New > Blueprint > escolha o repo > confirme as variáveis
+# MONGO_URI e ADMIN_PASSWORD são pedidas na criação (sync: false) e não ficam neste arquivo.
+services:
+  - type: web
+    name: pdv-simples-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: FRONTEND_URL
+        value: https://pdv-simples-web.onrender.com
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false
+  - type: web
+    name: pdv-simples-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://pdv-simples-api.onrender.com/api
