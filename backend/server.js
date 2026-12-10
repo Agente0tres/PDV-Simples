@@ -10,7 +10,7 @@ const connectDB = require('./db');
 connectDB();
 
 const app = express();
-const allowedOrigins = (process.env.FRONTEND_URL || 'https://pdv-mern-1.onrender.com')
+const allowedOrigins = (process.env.FRONTEND_URL || 'https://pdv-simples-web.onrender.com')
   .split(',')
   .map((origin) => origin.trim().replace(/\/$/, ''))
   .filter(Boolean);
